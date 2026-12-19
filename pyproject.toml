@@ -49,4 +49,4 @@ select = ["E", "F", "I", "UP", "B"]
 ignore = ["E501"]  # the formatter handles code; long human-readable strings are fine
 
 [tool.pytest.ini_options]
-testpaths = ["tests"]
+testpaths = ["tests", "examples/ten-callbacks"]

@@ -56,6 +56,9 @@ payment right now?* If the answer is "days", station 7 applies regardless of the
 Each station with its manual checks and the incidents behind it, as a longer read:
 [Seven places a webhook dies between the provider and your database](docs/lost-callbacks.md).
 
+The opposite problem, a message that marks an order paid when nobody paid, has its own page and a
+test to run against your handler: [Ten callbacks that must not mark an order as paid](docs/ten-callbacks.md).
+
 ## Inputs
 
 Every input is optional. Each one unlocks a subset of the checks; the report marks the rest
