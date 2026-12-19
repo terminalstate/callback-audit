@@ -44,6 +44,8 @@ Not an attack at all. Stripe says an endpoint ["might occasionally receive the s
 
 The customer pays for a cheap order and the message names an expensive one. This works wherever the order number comes from a field the customer can influence: metadata, a reference, a parameter of the return page. Remember which payment you created for which order, and compare.
 
+Mind providers that give every attempt a new id. If the first card was refused, the payment that succeeds has an id you have never seen. Tie it to the order by something you set yourself and the signature covers, and let a new attempt replace a failed one.
+
 ### 7. The right order, a smaller amount
 
 Compare the amount with the order, not with zero. A mismatch is not always fraud. Carts get edited in a second tab while the payment page is open.
